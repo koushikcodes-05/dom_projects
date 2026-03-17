@@ -1,0 +1,190 @@
+/* body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#121212;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+}
+
+.container{
+    background:#1e1e1e;
+    padding:30px;
+    border-radius:10px;
+    width:350px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.input-box{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+input{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    outline:none;
+    background:#2a2a2a;
+    color:white;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:6px;
+    background:#4caf50;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0c49aa;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+    margin-top:20px;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#2a2a2a;
+    padding:10px;
+    border-radius:6px;
+    margin-top:10px;
+}
+
+.delete{
+    background:#e53935;
+    border:none;
+    color:white;
+    padding:5px 10px;
+    border-radius:4px;
+    cursor:pointer;
+}
+.delete:hover{
+    background: #43a047;
+}
+.save{
+    background:#e53935;
+    border:none;
+    color:white;
+    padding:5px 10px;
+    border-radius:4px;
+    cursor:pointer;
+    display: none;
+}
+
+     */
+
+     body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#121212;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+}
+
+.container{
+    background:#1e1e1e;
+    padding:30px;
+    border-radius:10px;
+    width:350px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.input-box{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+input{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    outline:none;
+    background:#2a2a2a;
+    color:white;
+}
+
+/* ADD BUTTON */
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:6px;
+    background:#2196f3;
+    color:white;
+    cursor:pointer;
+}
+button:hover{
+    background:#1976d2;
+}
+
+/* SAVE BUTTON */
+.save{
+    background:#3d873f;
+    border:none;
+    color:white;
+    padding:5px 10px;
+    border-radius:4px;
+    margin-right: 8px;
+    cursor:pointer;
+    display: none;
+}
+.save:hover{
+    background:#2e7d32;
+}
+
+/* DELETE BUTTON */
+.delete{
+    background:#e53935;
+    border:none;
+    color:white;
+    padding:5px 10px;
+    border-radius:4px;
+    cursor:pointer;
+}
+.delete:hover{
+    background:#b71c1c;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+    margin-top:20px;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#2a2a2a;
+    padding:10px;
+    border-radius:6px;
+    margin-top:10px;
+}
+
+.twoButtons{
+    display:flex;
+    justify-content:right;
+    align-items:center;
+    background:#2a2a2a;
+    padding:10px;
+    border-radius:6px;
+    margin-top:10px;
+}
